@@ -1,0 +1,30 @@
+{
+  "id": "inspection-1741440000-abcd1234",
+  "photoUri": "file:///var/mobile/Containers/Data/Application/.../Camera/equipment-photo-1.jpg",
+  "audioUri": "file:///var/mobile/Containers/Data/Application/.../Recordings/inspection-audio-1.m4a",
+  "transcript": "Inspecting the main HVAC unit in Building A. Unit is running normally but filters need replacement. Some dust accumulation on coils. Serial number EQ-24567 from QR code scan.",
+  "qrCodeData": "EQ-24567",
+  "latitude": 34.0522,
+  "longitude": -118.2437,
+  "accuracy": 15.5,
+  "timestamp": "2026-03-08T12:00:00Z",
+  "inspectionData": {
+    "serial_number": "EQ-24567",
+    "equipment_category": "HVAC",
+    "condition": "Good",
+    "inspection_type": "Routine",
+    "compliance_status": "Compliant",
+    "condition_summary": "HVAC unit operating normally with minor maintenance needed",
+    "safety_concerns": [],
+    "maintenance_actions": [
+      "Replace air filters",
+      "Clean evaporator coils",
+      "Check refrigerant levels"
+    ],
+    "replacement_parts_needed": ["Air filters (20x25x4 MERV 13)"],
+    "percent_functional": 85,
+    "tags": ["HVAC", "routine-maintenance", "building-a"],
+    "confidence": 0.92
+  },
+  "syncStatus": "Pending"
+}
